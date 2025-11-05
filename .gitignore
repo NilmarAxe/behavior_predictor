@@ -1,0 +1,25 @@
+# Rust compiled files
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo lock file (uncomment if building a library)
+# Cargo.lock
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+
+# Backup files
+*.bak
+*.tmp
+
+# OS files
+Thumbs.db
